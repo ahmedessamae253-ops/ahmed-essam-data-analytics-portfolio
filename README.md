@@ -1,4 +1,4 @@
-Ahmed Essam
+# Ahmed Essam
 
 Data Analytics Portfolio
 
@@ -23,21 +23,21 @@ Technical Skills
 
 ## My Projects
 
-1. Sales & Target Performance Analysis – Power BI
+# 1. Sales & Target Performance Analysis – Power BI
 
 * Sales revenue and target achievement.
 * Revenue variance analysis.
 * Sales performance by city and region.
 * Product and quarterly performance.
 
-2. Sales Performance & Profitability Analysis – Power BI
+# 2. Sales Performance & Profitability Analysis – Power BI
 
 * Total sales, net revenue, and gross profit.
 * Profit margin and discount analysis.
 * Regional and product category analysis.
 * Customer segment and sales channel analysis.
 
-3. Interactive Sales Dashboard – Excel
+# 3. Interactive Sales Dashboard – Excel
 
 * Sales performance by city and product.
 * Sales representative performance.
@@ -45,7 +45,7 @@ Technical Skills
 * Monthly sales tracking.
 * Interactive dashboard and KPIs.
 
-4. Sales Data Analysis – SQL
+# 4. Sales Data Analysis – SQL
 
 * SQL-based sales data analysis.
 * Business questions and performance reporting.
