@@ -119,11 +119,10 @@ I am developing my data analytics skills to combine my practical sales experienc
 Over 10 years of experience in sales, currently working in sales operations and team leadership.
 
 
+## 📫 Contact
+- **Email:** [ahmedessam.ae253@gmail.com](mailto:ahmedessam.ae253@gmail.com)
+- **Phone / WhatsApp:** +201096090103 | +201110005194
+- **Location:** Egypt
+- **GitHub:** [ahmedessamae253-ops](https://github.com/ahmedessamae253-ops)
 
-
-## Contact
-
-* Email:** ahmedessam.ae253@gmail.com
-
-* Location:** Egypt
 
