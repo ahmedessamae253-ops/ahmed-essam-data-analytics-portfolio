@@ -77,9 +77,9 @@ Key Analysis:
 * Quarterly Sales Trends
 * Product Performance
 
-* Contact
+## Contact
 
-Email: ahmedessam.ae253@gmail.com
+* Email: ahmedessam.ae253@gmail.com
 
-Location: Egypt
+* Location: Egypt
 
