@@ -59,13 +59,13 @@ Over 10 years of experience in sales, currently working in sales operations and 
 Project 1: Sales & Target Performance – Power BI
 
 Sales Dashboard
-![Sales Dashboard](sales-dashboard.png.png)
+![Sales Dashboard](Images/sales-dashboard.png.png)
 
 Profit Dashboard
-![Profit Dashboard](profit-dashboard.png.png)
+![Profit Dashboard](Images/profit-dashboard.png.png)
 
 Sales Analysis
-![Sales Analysis](sales-Analysis.png.png)
+![Sales Analysis](Images/sales-Analysis.png.png)
 
 Tools: Power BI, Power Query, DAX
 
