@@ -23,23 +23,7 @@ Technical Skills
 
 My Projects
 
-Project 1: Sales & Target Performance – Power BI
-
-Sales Dashboard
-
-Profit Dashboard
-
-Sales Analysis
-
-Tools: Power BI, Power Query, DAX
-
-Key Analysis:
-
-* Total Revenue and Target Achievement
-* Sales Performance by City and Region
-* Profitability Analysis
-* Quarterly Sales Trends
-* Product Performance
+1. Sales & Target Performance Analysis – Power BI
 
 * Sales revenue and target achievement.
 * Revenue variance analysis.
@@ -71,8 +55,31 @@ Professional Background
 
 Over 10 years of experience in sales, currently working in sales operations and team leadership.
 
-Contact
+
+Project 1: Sales & Target Performance – Power BI
+
+Sales Dashboard
+![Sales Dashboard](sales-dashboard.png.png)
+
+Profit Dashboard
+![Profit Dashboard](profit-dashboard.png.png)
+
+Sales Analysis
+![Sales Analysis](sales-Analysis.png.png)
+
+Tools: Power BI, Power Query, DAX
+
+Key Analysis:
+
+* Total Revenue and Target Achievement
+* Sales Performance by City and Region
+* Profitability Analysis
+* Quarterly Sales Trends
+* Product Performance
+
+* Contact
 
 Email: ahmedessam.ae253@gmail.com
 
 Location: Egypt
+
