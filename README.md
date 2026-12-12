@@ -24,6 +24,19 @@ Technical Skills
 My Projects
 
 1. Sales & Target Performance Analysis – Power BI
+2. ## Project 1: Sales & Target Performance – Power BI
+
+### Sales Dashboard
+
+![Sales Dashboard](Images/Sales-Dashboard.png)
+
+### Profit Dashboard
+
+![Profit Dashboard](Images/Profit-Dashboard.png)
+
+### Sales Analysis
+
+![Sales Analysis](Images/Sales-Analysis.png)
 
 * Sales revenue and target achievement.
 * Revenue variance analysis.
@@ -60,16 +73,3 @@ Contact
 Email: ahmedessam.ae253@gmail.com
 
 Location: Egypt
-## Project 1: Sales & Target Performance – Power BI
-
-### Sales Dashboard
-
-![Sales Dashboard](Sales-Dashboard.png)
-
-### Profit Dashboard
-
-![Profit Dashboard](Profit-Dashboard.png)
-
-### Sales Analysis
-
-![Sales Analysis](Sales-Analysis.png)
