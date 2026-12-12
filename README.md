@@ -30,13 +30,13 @@ I am developing my data analytics skills to combine my practical sales experienc
 - Product and quarterly performance
 
 #### Sales Dashboard
-![Sales Dashboard](Images/project1-sales.png)
+![Sales Dashboard](Images/project1-sales.png.png)
 
 #### Profit Dashboard
-![Profit Dashboard](Images/project1-profit.png)
+![Profit Dashboard](Images/project1-profit.png.png)
 
 #### Sales Analysis (Why Analysis)
-![Sales Analysis](Images/project1-analysis.png)
+![Sales Analysis](Images/project1-analysis.png.png)
 
 **Tools:** Power BI, Power Query, DAX
 
@@ -55,10 +55,10 @@ I am developing my data analytics skills to combine my practical sales experienc
 - Customer segment and sales channel analysis
 
 #### Sales Performance Dashboard
-![Sales Performance Dashboard](Images/project2-sales.png)
+![Sales Performance Dashboard](Images/project2-sales.png.png)
 
 #### Why Analysis (Profit by Category, Discount & Region)
-![Why Analysis](Images/project2-why.png)
+![Why Analysis](Images/project2-why.png.png)
 
 **Tools:** Power BI, Power Query, DAX
 
@@ -77,7 +77,7 @@ I am developing my data analytics skills to combine my practical sales experienc
 - Monthly sales tracking
 - Interactive dashboard and KPIs
 
-![Excel Sales Dashboard](Images/project3-excel.png)
+![Excel Sales Dashboard](Images/project3-excel.png.png)
 
 **Tools:** Excel, Pivot Tables, Pivot Charts, Slicers
 
@@ -90,36 +90,36 @@ I am developing my data analytics skills to combine my practical sales experienc
 
 ---
 ### 4. Sales Data Analysis – SQL
+- SQL-based sales data analysis on the AdventureWorks2022 database
+- Business questions and performance reporting
+- 🚧 Project in progress
 
-* SQL-based sales data analysis.
-* Business questions and performance reporting.
-* Project in progress.
+#### Top 10 Best-Selling Products
+![Top 10 Products](Images/project4-top-products.png.png)
+
+#### Product Ranking by Quantity Sold
+![Product Ranking](Images/project4-ranking.png.png)
+
+#### Products With No Sales
+![Unsold Products](Images/project4-unsold.png.png)
+
+**Tools:** SQL Server, SSMS
+
+**SQL Skills Used:** `INNER JOIN`, `LEFT JOIN`, `GROUP BY`, `ORDER BY`, `SUM`, `COUNT(DISTINCT)`, `COALESCE`, `CASE`
+
+**Key Insights:**
+- AWC Logo Cap is the best-selling product with 8,311 units sold across 3,382 orders
+- Water Bottle (30 oz.) and Sport-100 Helmet (Blue) follow in the top 3
+- 266 products have recorded sales, out of 504 products in the catalog, which helps identify products with no sales
+
+---
 
 ## Professional Background
 
 Over 10 years of experience in sales, currently working in sales operations and team leadership.
 
 
-## Project 1: Sales & Target Performance – Power BI
 
-Sales Dashboard
-![Sales Dashboard](Images/sales-dashboard.png.png.png)
-
-Profit Dashboard
-![Profit Dashboard](Images/profit-dashboard.png.png.png)
-
-Sales Analysis
-![Sales Analysis](Images/sales-Analysis.png.png.png)
-
-Tools: Power BI, Power Query, DAX
-
-Key Analysis:
-
-* Total Revenue and Target Achievement
-* Sales Performance by City and Region
-* Profitability Analysis
-* Quarterly Sales Trends
-* Product Performance
 
 ## Contact
 
