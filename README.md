@@ -21,7 +21,7 @@ Technical Skills
 * KPI Analysis
 * Sales Performance Analysis
 
-My Projects
+## My Projects
 
 1. Sales & Target Performance Analysis – Power BI
 
@@ -56,7 +56,7 @@ Professional Background
 Over 10 years of experience in sales, currently working in sales operations and team leadership.
 
 
-Project 1: Sales & Target Performance – Power BI
+## Project 1: Sales & Target Performance – Power BI
 
 Sales Dashboard
 ![Sales Dashboard](Images/sales-dashboard.png.png.png)
