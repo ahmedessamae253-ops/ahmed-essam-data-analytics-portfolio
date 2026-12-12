@@ -23,8 +23,7 @@ Technical Skills
 
 My Projects
 
-1. Sales & Target Performance Analysis – Power BI
-2. ## Project 1: Sales & Target Performance – Power BI
+1. ## Project 1: Sales & Target Performance – Power BI
 
 ### Sales Dashboard
 
