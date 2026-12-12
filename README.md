@@ -22,20 +22,23 @@ Technical Skills
 * Sales Performance Analysis
 
 My Projects
+Project 1: Sales & Target Performance – Power BI
 
-1. ## Project 1: Sales & Target Performance – Power BI
+Sales Dashboard
 
-### Sales Dashboard
+Profit Dashboard
 
-![Sales Dashboard](Images/Sales-Dashboard.png)
+Sales Analysis
 
-### Profit Dashboard
+Tools: Power BI, Power Query, DAX
 
-![Profit Dashboard](Images/Profit-Dashboard.png)
+Key Analysis:
 
-### Sales Analysis
-
-![Sales Analysis](Images/Sales-Analysis.png)
+* Total Revenue and Target Achievement
+* Sales Performance by City and Region
+* Profitability Analysis
+* Quarterly Sales Trends
+* Product Performance
 
 * Sales revenue and target achievement.
 * Revenue variance analysis.
