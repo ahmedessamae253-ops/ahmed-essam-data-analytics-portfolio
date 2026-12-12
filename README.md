@@ -64,12 +64,12 @@ Location: Egypt
 
 ### Sales Dashboard
 
-![Sales Dashboard](Images/Sales-Dashboard.png)
+![Sales Dashboard](Sales-Dashboard.png)
 
 ### Profit Dashboard
 
-![Profit Dashboard](Images/Profit-Dashboard.png)
+![Profit Dashboard](Profit-Dashboard.png)
 
 ### Sales Analysis
 
-![Sales Analysis](Images/Sales-Analysis.png)
+![Sales Analysis](Sales-Analysis.png)
