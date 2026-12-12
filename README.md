@@ -1,6 +1,6 @@
 # Ahmed Essam
 
-Data Analytics Portfolio
+## Data Analytics Portfolio
 
 Sales Professional | Data Analyst | Business Intelligence
 
@@ -10,7 +10,7 @@ I am a sales professional with over 10 years of experience in sales operations, 
 
 I am developing my data analytics skills to combine my practical sales experience with data-driven business insights.
 
-Technical Skills
+# Technical Skills
 
 * Microsoft Excel
 * Power BI
