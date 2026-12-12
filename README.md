@@ -60,3 +60,16 @@ Contact
 Email: ahmedessam.ae253@gmail.com
 
 Location: Egypt
+## Project 1: Sales & Target Performance – Power BI
+
+### Sales Dashboard
+
+![Sales Dashboard](Images/Sales-Dashboard.png)
+
+### Profit Dashboard
+
+![Profit Dashboard](Images/Profit-Dashboard.png)
+
+### Sales Analysis
+
+![Sales Analysis](Images/Sales-Analysis.png)
